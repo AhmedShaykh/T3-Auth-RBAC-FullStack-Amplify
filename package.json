@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:amplify": "npx --yes @aws-amplifygen3/adapter-nextjs",
     "start": "next start",
     "postinstall": "prisma generate",
     "migrate": "prisma migrate dev --name init"
