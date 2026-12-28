@@ -1,0 +1,1 @@
+# T3 Auth RBAC Full-Stack Application With AWS Amplify Deployment!
